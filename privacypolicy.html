@@ -1,107 +1,253 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Progress Evolved Privacy Policy</title>
-    <style>
-      body {
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 32px 20px;
-        color: #1c1a17;
-        background: #fffdfa;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        line-height: 1.6;
-      }
-      h1,
-      h2 {
-        line-height: 1.2;
-      }
-    </style>
-  </head>
-  <body>
-    <h1>Progress Evolved Privacy Policy</h1>
-    <p>Last updated: 11 December 2026</p>
-    <p><strong>Your progress is private.</strong> Your photos, measurements and journals stay on your device. We cannot access them. You control what you share, export, synchronise or back up. We receive feedback only when you choose to send it.</p>
-    <p>You do not need a Progress Evolved account. We have no server storing your tracker history. If you choose to include something from your tracker in a support message or attachment, we can see what you send.</p>
-    <p>The app uses a few Google services: Google AdMob for the banner ad, Google Play Billing for purchases, Google Play for app updates, and Google ML Kit for on-device photo analysis. These services can receive device and usage information, described below. They do not receive tracker history, progress photos, notes, journals, backup contents, or Health Connect records from Progress Evolved.</p>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Progress Evolved Privacy Policy</title>
+  <style>
+    :root { --paper:#f3f1ec; --surface:#fffefa; --ink:#0b0c0e; --muted:#52514e; --rule:#d7d4cc;
+      --coral:#f2694e; --link:#95361f }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#0b0c0e; --surface:#18191c; --ink:#f3f1ec; --muted:#bbb9b3; --rule:#3e3e41; --link:#ffa18b }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 Inter,system-ui,sans-serif }
+    main { width:min(100%,44rem); margin:auto; padding:clamp(1rem,4vw,2.2rem) clamp(1rem,5vw,2.1rem) 2.75rem; overflow-wrap:anywhere }
+    h1 { margin:0; padding-top:1.1rem; border-top:5px solid var(--coral); font-size:1.08rem; line-height:1.35 }
+    p { margin:.65rem 0 }
+    .updated { font-size:.87rem; margin:.2rem 0 1.3rem; color:var(--muted) }
+    .lead { font-size:clamp(1.34rem,3.8vw,1.85rem); line-height:1.26; letter-spacing:-.025em; text-wrap:pretty }
+    .contact { margin:1rem 0 1.35rem; font-size:.96rem }
+    a { color:var(--link); text-underline-offset:.16em }
+    a:focus-visible, summary:focus-visible { outline:3px solid var(--link); outline-offset:2px }
+    section { margin:.55rem 0 }
+    details { background:var(--surface); border:1px solid var(--rule); border-radius:.8rem }
+    summary { position:relative; list-style:none; cursor:pointer; padding:.85rem 2.7rem .9rem 1.05rem;
+      color:var(--muted); border-radius:.8rem; font-size:.94rem; line-height:1.42 }
+    summary > strong { display:block; margin-bottom:.2rem; font-size:1.04rem; color:var(--ink) }
+    summary::-webkit-details-marker { display:none }
+    summary::after { content:''; position:absolute; top:50%; right:1rem; width:.55rem; height:.55rem;
+      border:solid var(--link); border-width:0 2px 2px 0; transform:translateY(-70%) rotate(45deg) }
+    details[open] summary::after { transform:translateY(-25%) rotate(225deg) }
+    summary:hover > strong, details[open] summary > strong { color:var(--link) }
+    details[open] summary { border-bottom:1px solid var(--rule); border-radius:.8rem .8rem 0 0 }
+    details[open] { padding-bottom:.55rem }
+    details p, details h2, details ul { margin-left:1.05rem; margin-right:1.05rem }
+    details ul { margin-block:.65rem; padding-inline-start:1.15rem }
+    details li + li { margin-top:.5rem }
+    details li::marker { color:var(--link) }
+    h2 { font-size:1.04rem; margin-top:1.4rem; margin-bottom:.3rem; line-height:1.35 }
+    h2 + p { margin-top:.4rem }
+    @media print {
+      :root { --paper:white; --surface:white; --ink:black; --muted:#333; --link:black }
+      main { max-width:none; padding:0 }
+      details { border:0 }
+      summary { break-after:avoid; padding:.5rem 0; font-size:1.15rem }
+      summary::after { display:none }
+      details::details-content { display:contents; content-visibility:visible }
+      details > * { display:block }
+      h2 { break-after:avoid }
+    }
+  </style>
+</head>
+<body>
+<main data-policy="android-ios">
+  <h1>Progress Evolved Privacy Policy</h1>
+  <p class="updated">Last updated: 20 December 2026</p>
+  <p class="lead"><strong>Your progress photos, measurements and notes stay on your device unless you choose to share, sync or back them up. We don’t get a copy.</strong></p>
+  <p>No account needed. We never use photos or health data for ads. Your device’s backup and photo sync settings still apply.</p>
+  <p class="contact">Privacy questions or complaints? Email <a href="mailto:progressevolvedapp@gmail.com">progressevolvedapp@gmail.com</a>.</p>
 
-    <h2>What the app stores</h2>
-    <p>Progress Evolved stores what you add: projects and the names of the people, pets, or things you track in them; weight, body fat, body measurements, steps, and custom metrics; progress photos with their captions, crops, and blur areas; notes, journals, goals, phases, and chart events; reminders; a record of files you import; and whether you have bought remove-ads. Your profile can also hold your height, used for BMI, and, if you choose, your sex (see Photos).</p>
-    <p>Tracker data is kept in an encrypted database. Progress photos and their thumbnails are stored encrypted on the device and hidden from the phone gallery. The encryption keys are protected by the Android Keystore on this phone. App preferences, such as your profile, reminder times, album choices, and Health Connect settings, are kept in the app's private storage outside the encrypted database. So are your achievements, the date of each project's last log (used for check-in nudges), the text of scheduled reminders and nudges, which names the project, and two Health Connect lists, described under Health Connect, that hold the dates and values of some weight, body fat, and steps readings.</p>
-    <p>Android's own cloud backup and phone-to-phone transfer do not copy any Progress Evolved data. To move to a new phone, create a .pebackup backup and restore it there.</p>
-    <p>Pregnancy projects on Android are private photo journals. The app does not calculate due dates, label pregnancy stages, track symptoms, or give pregnancy health advice. Dates saved by earlier versions can remain in the project and in backups.</p>
+  <section>
+    <details>
+      <summary><strong>Photos, entries and locks</strong> Your entries and photos are encrypted. Photo checks run on your device.</summary>
+      <h2>What stays on your device</h2>
+      <p>An encrypted database holds your projects, entries, measurements, steps, goals, phases and journals. You can add names, captions, reminders and custom measurements. Pregnancy journals may include dates you saved.</p>
+      <p>Spreadsheet imports keep the file name, column choices and row count.</p>
+      <ul>
+        <li>Photos and thumbnails are stored encrypted on the device and hidden from the phone gallery. Android Keystore or Apple Keychain protects the keys.</li>
+        <li>Your profile can include your height for BMI and, optionally, your sex. Your profile, album settings, achievements and last check-in date sit outside the encrypted database.</li>
+        <li>So do the text of scheduled reminders and nudges, and two Health Connect lists described below.</li>
+      </ul>
+      <h2>You choose which photos to import</h2>
+      <p>Album watch checks your chosen album until you turn it off. Removing an original from the currently watched album is a separate choice.</p>
+      <p>On supported devices, Android displays its own confirmation or Apple asks through Photos. Deleting a synced original can affect your other devices.</p>
+      <p>Originals and complete backups may keep the date and location if location tagging was on. To import from Samsung Secure Folder, use the Android share sheet.</p>
+      <h2>Face detection works on your device</h2>
+      <p>We use Apple Vision on iPhone and iPad and Google ML Kit on Android to detect faces and body positions for alignment, framing and blurring.</p>
+      <p>The app can read a scale photo on your device. It keeps only the weight you save.</p>
+      <p>ML Kit keeps images and recognised text on your device. It may send Google device and app information, performance and usage diagnostics and per-install identifiers.</p>
+      <h2>Check the blur before sharing</h2>
+      <p>Optional private-area detection runs on the device and uploads nothing. If you provide your sex, the app uses it to skip irrelevant areas. Results are pending suggestions.</p>
+      <ul>
+        <li>Once enabled, photos already in the app are checked only if you choose Scan all photos.</li>
+        <li>New photos that haven’t been checked are scanned before export. Suggestions start blurred in the export review. Check them because automatic detection can miss areas.</li>
+      </ul>
+      <h2>Your device handles face and fingerprint unlock</h2>
+      <p>The app only learns whether the unlock check succeeded. It never receives your fingerprint or face template.</p>
+      <p>App and project locks are optional. PINs and recovery keys are stored as one-way hashes.</p>
+      <h2>Reminders can appear on your lock screen</h2>
+      <p>Reminders and nudges name the project and may show time since your last entry. The app does not set reminders or nudges for a project while it is locked.</p>
+      <p>On Android 13 and newer, these need your permission, as they do on Apple devices. Earlier Android versions may show them by default. Turn them off in device settings.</p>
+    </details>
+  </section>
 
-    <h2>Photos</h2>
-    <p>The app can access photos when you take a progress photo, import selected images, share images into Progress Evolved through the Android share sheet, or enable album watch. Album watch uses Android photo-library permission to find new images in the album you choose. You can disable album import in Settings. For a photo imported from the currently watched album, Android 11 and newer may also offer a separate choice to delete the original. Android displays its own confirmation before that source image is deleted; cancelling leaves the Progress Evolved copy intact.</p>
-    <p>Each photo is kept as it was imported, so details the camera saved with it, such as when it was taken and, if location tagging was on, where, can remain inside the encrypted photo and inside complete backups. Exported photos are redrawn or cleaned and do not carry these details. Photos are never sent to AdMob, Google Play Billing, or us.</p>
-    <p>On-device photo analysis uses Google ML Kit. It finds faces and body positions, which the app uses to line up and frame comparisons (on by default), crop to the body, blur faces in exports, and suggest private areas. It also reads a scale's display from a photo you take or pick; that photo is not kept, only the weight you save. Photo, image, and recognised text content processed by ML Kit stays on the device and is not sent to Google. Google ML Kit may collect device and app information, performance and usage diagnostics, and per-install identifiers. Other photo checks, such as spotting duplicates and checking brightness, also run on the phone.</p>
-    <p>Optional private-area detection runs on the device and uploads nothing, using a detection model included with the app. If you set your sex, in Settings or when setup asks for it, detection uses it only to skip body areas that cannot apply to you. Detector results are stored only as pending suggestions and do not change your photos. Detection checks photos added after you turn it on; photos already in the app are checked only if you choose <strong>Scan all photos</strong> in Settings. When detection is on and you export, any photo added since you turned it on that has not been checked yet is checked first, suggested areas start blurred in the export review, and you choose what stays blurred. Manual blur remains available because automatic detection can miss areas.</p>
-    <p>Samsung Secure Folder uses a separate Android profile. Progress Evolved cannot directly read photos across that profile boundary; you can share photos from inside Secure Folder into Progress Evolved through the Android share sheet.</p>
+  <section>
+    <details>
+      <summary><strong>Health data and scales</strong> You choose what to import. Sending readings back is off by default.</summary>
+      <h2>You control which readings are shared</h2>
+      <p>With permission, the app imports weight, body fat and steps to track progress, and height for BMI. Health data is never used for advertising, sold or shared with advertisers.</p>
+      <ul>
+        <li>Imported readings can appear in exports and encrypted backups.</li>
+        <li>You can turn on sharing of weight, body fat and steps with your health app. Other apps you allow can read them.</li>
+        <li>Health apps keep separate copies, so deleting entries or data in Progress Evolved does not remove them.</li>
+      </ul>
+      <h2>Manage Apple Health access in the Health app</h2>
+      <p>You can change permissions or remove readings there. An empty result can mean there are no readings or that permission was declined.</p>
+      <h2>You can switch off Health Connect sync</h2>
+      <p>Change or revoke access in Android settings. Imports cover the last month unless you choose another range. Reading historical Health Connect data older than 30 days requires permission.</p>
+      <ul>
+        <li>If you connect Health Connect while setting up the app, Keep Health Connect synced starts switched on. You can turn it off.</li>
+        <li>While it’s on, the app imports new readings when you open or return to it.</li>
+        <li>After your first import, pulling down to refresh the timeline also imports recent readings, even when automatic sync is off.</li>
+      </ul>
+      <h2>Check before importing a CSV</h2>
+      <p>Some versions use one write-back setting for manual entries and CSV imports. Turn it off before importing to avoid duplicates.</p>
+      <p>If there’s a separate option, it starts unchecked for each file. The app skips days with existing weight, body fat or steps readings, or if it cannot check all three.</p>
+      <h2>Some readings can come back</h2>
+      <p>If you delete a weight from the chart and it came from Health Connect, the app remembers its date and value to prevent re-import.</p>
+      <p>Deleting the whole entry or day does not do this, so a later sync can import that reading again.</p>
+      <p>To avoid duplicates, the app keeps the date and value it last wrote for each reading. Both lists are included in backups and are not cleared by Delete device data.</p>
+      <p>Clearing the app’s storage in Android settings removes those lists and all other local app data.</p>
+      <h2>Bluetooth scans don’t track your location</h2>
+      <p>For Bluetooth scales, the app uses nearby device details only during a weigh-in and keeps only the weight you save. Android 11 and earlier require location permission for Bluetooth scanning.</p>
+    </details>
+  </section>
 
-    <h2>Health Connect</h2>
-    <p>With your permission, Progress Evolved can read weight, body fat, steps, height, and historical Health Connect data, including readings more than 30 days old. Imports cover the last month unless you choose another range in Settings. Height fills in your profile for BMI. Automatic sync is optional. If you connect Health Connect while setting up the app, <strong>Keep Health Connect synced</strong> starts switched on; you can switch it off there or later in Settings. While it is on, the app imports new readings when you open or return to it. Once you have imported from Health Connect, pulling down to refresh the timeline also imports recent readings, even when automatic sync is off.</p>
-    <p>Write-back is off by default. If you turn it on, Progress Evolved can save weight, body fat, and steps to Health Connect. Other apps you allow can read them, and deleting entries or data in Progress Evolved does not remove them. You can delete them in Health Connect.</p>
-    <p>Some versions use one write-back setting for manual entries and CSV imports. If your import screen has no separate Health Connect option, switch off write-back before importing a CSV to keep those readings in Progress Evolved. Otherwise, a reading another app has already saved could appear twice.</p>
-    <p>Where the import screen offers a separate Health Connect option, it starts unchecked for each file. If you select it, the app checks for weight, body fat and steps from any app. It skips the whole day in Health Connect if it finds any of those readings or cannot check all three. Your local import still goes ahead.</p>
-    <p>If you delete a weight from the chart and it came from Health Connect, the app remembers its date and value with your preferences, so a later sync does not bring it back. Deleting the whole entry or day does not do this, so a later sync can import that reading again. If write-back is on, the app also keeps, with your preferences, the date and value it last wrote for each reading, so it does not write the same value twice. Both lists are included in backups and are not cleared by <strong>Delete device data</strong>.</p>
-    <p>Health Connect data is used only to record and show your progress in the app. It is stored locally, is never used for advertising, and is not shared with AdMob, Google Play Billing, or anyone else. It leaves the phone only in exports or backups you make. You can revoke Health Connect permissions in Android settings.</p>
-    <p>On Samsung devices, Health Connect data inside Secure Folder is isolated from apps outside that profile; Progress Evolved and Health Connect must be in the same Android profile for import or write-back to work.</p>
+  <section>
+    <details>
+      <summary><strong>Sharing and backups</strong> The app encrypts backups. Exported photos and reports are ordinary files.</summary>
+      <h2>Check what’s in a file before sharing</h2>
+      <p>Photos, videos, reports, spreadsheets and recaps can include names, dates, measurements, captions or notes. Photo ZIP bundles always include a measurements file and photo list.</p>
+      <ul>
+        <li>You choose where files go. Apps with access can read them. Copied text goes to your clipboard.</li>
+        <li>Photos and videos can appear in Apple Photos or in DCIM/Progress Evolved Exports on newer Android devices. Your gallery or storage provider may sync them to the cloud.</li>
+        <li>Comparison exports and report cards show the Progress Evolved mark and QR code by default. The code opens our public page, contains no personal information and can be turned off.</li>
+      </ul>
+      <h2>Your backup password protects every project</h2>
+      <p>Only .pebackup backups are encrypted by the app. They include locked projects, items in Trash, settings and health readings.</p>
+      <p>Complete backups also include original photos, camera details and any pending private-area suggestions. Data-only backups omit photos.</p>
+      <p>Unlock projects before a manual backup. Backups do not include app or project locks. Anyone with the file and password can read it. We cannot recover lost passwords.</p>
+      <h2>Where automatic backups are stored</h2>
+      <p>Automatic backups are optional. They include locked projects without asking for their PINs. The password stays in secure storage on your device.</p>
+      <ul>
+        <li>On Android, choose a folder. A cloud provider receives the encrypted backup if you choose its folder.</li>
+        <li>On iPhone and iPad, the app saves automatic backups in its on-device storage and marks them for exclusion from iCloud Backup.</li>
+      </ul>
+      <p>For each backup type, complete or data-only, the app keeps the newest one to three copies as you choose and deletes its older automatic backups.</p>
+      <p>Android’s system cloud backup and phone-to-phone transfer do not copy your app data. On iPhone and iPad, the app marks its measurement database for exclusion from iCloud Backup. Check your Files and iCloud Photos settings for files you export or photos in your library.</p>
+    </details>
+  </section>
 
-    <h2>Bluetooth scales</h2>
-    <p>When you choose to read a Bluetooth scale while adding an entry, the app scans for nearby Bluetooth devices for up to 12 seconds and can connect to a supported scale to read its weight. The names and addresses of nearby devices are used only during that reading and are not saved; only the weight you save is kept. On Android 12 and newer, the app's Bluetooth permissions do not include location access. Android 11 and older require location permission for Bluetooth scanning; Progress Evolved does not read or store your location.</p>
+  <section>
+    <details>
+      <summary><strong>Ads and purchases</strong> Google may receive device data for ads. Your app store handles payments.</summary>
+      <h2>Ads never use your photos or health data</h2>
+      <p>The banner uses Google AdMob. We request non-personalised advertising for general audiences. We never send AdMob photos, notes or health readings.</p>
+      <ul>
+        <li>Google can use your IP address to estimate your approximate location.</li>
+        <li>It may use ad interactions, device identifiers, crash reports and other diagnostics to deliver and measure ads, analyse performance and prevent fraud.</li>
+        <li>The app does not request access to the Android advertising ID or Android Privacy Sandbox ad-targeting permissions. Google may use app-scoped device or account identifiers.</li>
+      </ul>
+      <p>Where required, Google asks for your choices before ads start. Review or withdraw consent in <strong>Privacy and cookie settings</strong> where available. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps</a>.</p>
+      <h2>We never see your card details</h2>
+      <p>Google Play Billing or Apple handles payment and keeps the record. The app uses store information to complete purchases and restore Remove Ads.</p>
+      <p>Google Play supplies a product ID, purchase state and purchase token. Apple supplies verified transaction details. Optional support purchases are tips and do not remove ads.</p>
+      <h2>You can read this policy offline</h2>
+      <p>Opening the web page shares your IP address and browser information with GitHub Pages. iPhone and iPad use a local copy. Android checks online and saves the latest copy.</p>
+      <p>Health Connect opens the built-in copy and a link tapped there opens inside that screen.</p>
+      <p>Each time you open or return to the app on Android, it asks Google Play whether an update is available.</p>
+      <p>Your device or store may share usage and crash diagnostics according to your settings. The app has no analytics or crash-reporting tools of its own.</p>
+    </details>
+  </section>
 
-    <h2>Notifications</h2>
-    <p>Progress Evolved can show a daily reminder at the time you set, a check-in nudge when a project has gone longer than usual without a log, and notices such as a backup being written. On Android 13 and newer, these need your permission; on older versions, Android allows them unless you turn them off. Reminders and nudges name the project, and nudges say how many days it has been since its last log. Depending on your lock-screen settings, they can appear on the lock screen. The app does not set reminders or nudges for a project while it is locked. Notifications are scheduled on the phone, not sent from a server, and you can turn them off in Android settings.</p>
+  <section>
+    <details>
+      <summary><strong>Feedback and support</strong> You choose what to send. Leave out private photos and health data.</summary>
+      <h2>You decide whether to attach anything</h2>
+      <p>We receive feedback only when you choose to send it. Opening the form gives Tally your connection details, including your IP address.</p>
+      <p><strong>Save image and open feedback form</strong> fills in your app version and, on Android, the Android API level. You choose whether to attach images, videos, PDFs or text files.</p>
+      <p>The diagnostic image masks photos, measurements and personal text. Its file name may show the screen, version, release channel and system details.</p>
+      <p>It stays in Photos or in Pictures/Progress Evolved Diagnostics on Android until you remove it. Check attachments first. Never include passwords, backups or recovery keys.</p>
+      <h2>The form and review sheet keep feedback for 90 days</h2>
+      <p>Tally stores your answers and files. Our private Google review sheet stores submitted answers, including any contact email, and attachment names. Both copies are deleted after 90 days.</p>
+      <h2>Emails and issues can outlast those 90 days</h2>
+      <p>A review notification email in our inbox includes the report title and links. If you email us directly, we see your address and message.</p>
+      <ul>
+        <li>An approved report creates a private GitHub issue with an attachment count and sometimes a category, app and Android versions and submission reference.</li>
+        <li>It excludes your message, contact email, file names and attachment links. A reviewer can add a summary with personal details removed.</li>
+        <li>Older issues may include original replies, contact details, file names and private Tally links to the attached files.</li>
+      </ul>
+      <p>We keep emails and issues while needed to answer you, investigate problems, document fixes or resolve disputes. Public GitHub issue forms show your post and username.</p>
+      <h2>We use your Play email for test access</h2>
+      <p>Tally emails us your Google Play address and optional name. We keep them while your request or access is active to manage testing and contact you.</p>
+    </details>
+  </section>
 
-    <h2>App lock</h2>
-    <p>App lock and project locks are optional. PINs and recovery keys are stored only as one-way hashes in Android's secure storage. Fingerprint or face unlock is handled by Android; Progress Evolved only learns whether it succeeded and never receives biometric data. While a lock is on, the app hides its screen in the recent-apps view. Locks apply to this phone only and are not included in backups.</p>
+  <section>
+    <details>
+      <summary><strong>Deleting your data</strong> Trash usually keeps items for 30 days. Delete backups and shared copies separately.</summary>
+      <h2>You can restore items from Trash</h2>
+      <p>Entries, photos, journals and projects normally stay in Trash for 30 days. They’re permanently deleted the next time you open the app after that. Restore a project from Manage projects.</p>
+      <p>Emptying Trash deletes the entries, photos, and journals it shows. Hidden items, such as those from a locked project, stay until they are visible again or the 30 days expire.</p>
+      <h2>Each option in Settings deletes different things</h2>
+      <p>Under <strong>Delete device data</strong>, choose which information to erase.</p>
+      <ul>
+        <li><strong>All photos.</strong> This resets the import list and switches a watched album that imports automatically to Ask every time. Deleting here does not delete the original.</li>
+        <li><strong>All body measurements.</strong> This also clears the weight and body fat saved with each photo. You keep custom metric values, goals, phases and chart events.</li>
+        <li><strong>All photos and data.</strong> This removes entries, photos, journals, goals, phases, chart events and import records, including items in Trash.</li>
+      </ul>
+      <p>Your projects and preferences, including profile height and sex, locks, reminders, achievements, backup settings and sync history, can remain.</p>
+      <h2>Restoring a photo can bring back measurements</h2>
+      <p>Deleting body measurements leaves deleted entries and photos in Trash unchanged. Their readings can return on restore. Measurements in projects already in Trash are cleared.</p>
+      <h2>You can erase a locked project if you forget the PIN</h2>
+      <p>Use Manage projects. The default project cannot be deleted. You can erase its contents there or from its lock screen when no other project is locked.</p>
+      <p>After you type DELETE, if your profile has a height or sex, the app asks whether to delete them too.</p>
+      <p>If you remove them, the next time you set up a project the app asks for them again. Cancel leaves the project as it is.</p>
+      <h2>Delete separate copies where you saved them</h2>
+      <p>Remove exports, backups and records written to Health Connect or Apple Health separately.</p>
+      <p>Readings that came from Health Connect stay in Health Connect, so a later sync can import them again.</p>
+      <p>The same applies to Apple Health. Revoke permissions first to stop imports.</p>
+    </details>
+  </section>
 
-    <h2>Exports and backups</h2>
-    <p>You can export CSV files, photo ZIP bundles, PDF summaries, report cards, comparison images and videos, time-lapse videos and plans, recap files, single photos, and password-encrypted .pebackup backups. Manual exports are created only when you choose to create them. Only .pebackup backups are encrypted. Other exports are ordinary files that can include your measurements, dates, notes, captions, or project name, listed in the file or drawn onto images, depending on the export and your export settings. Photo ZIP bundles always include a measurements file and a list of the photos with their dates, measurements, and captions.</p>
-    <p>Sharing hands the file to the app you pick in the Android share sheet. Saving lets you choose a location in Android's save dialog, except comparison images and videos, single photos, and time-lapse videos, which are saved to your phone's gallery in DCIM/Progress Evolved Exports (Android 9 and older asks where to save them). Files in the gallery or a shared folder can be seen by other apps with photo or file access, and a photo-backup or cloud-storage app may upload them under its own settings. Copy buttons place text, such as your progress recap, on the phone's clipboard.</p>
-    <p>Comparison exports and report cards show the Progress Evolved mark and a QR code by default. The QR code opens our public tester page and contains nothing about you. You can turn either off in the comparison export options, and report cards follow the same choice.</p>
-    <p>Complete .pebackup backups hold every project, items in Trash, your preferences including profile height and sex and the Health Connect lists, your achievements, and your original photos with their camera details and any pending private-area suggestions. Data-only backups leave photos out. Before a manual backup, the app asks for the PIN of each locked project that is not already unlocked. Backups do not include app or project locks, so anyone with a backup file and its password can open everything in it. Backup passwords are required to restore backup contents, and the app cannot recover a forgotten password.</p>
-    <p>Automatic backups are optional. If you enable automatic backups, the app stores your chosen password in device-local secure storage and creates encrypted backups in the folder you select. If you choose a cloud provider, it receives the encrypted file. They include locked projects without asking for their PINs. A backup is encrypted and written straight into that folder while the app is open, and its progress, with a Cancel button, shows in a notification. If a backup is cancelled or fails, or the app is closed before it finishes, the app deletes the unfinished file from that folder, straight away or the next time you open it. For each backup type, complete or data-only, the app keeps the newest one to three automatic backups, as you choose, and deletes its older automatic backups of that type from that folder. A cloud-storage app may sync that folder under its own settings.</p>
-    <p>When you import a CSV or spreadsheet file or restore a backup, the app reads only the file you pick, on the phone. It keeps a record of each import: the file name, the columns you matched, and the number of rows.</p>
-
-    <h2>Ads and purchases</h2>
-    <p>The app shows a banner ad from Google AdMob until you buy remove-ads. Every banner request asks for non-personalized advertising and limits creatives to Google's general-audience rating. The app does not request access to the Android advertising ID or Android Privacy Sandbox ad-targeting permissions. Before ads start, Google's consent message asks for advertising privacy choices where required; you can review or change them later through <strong>Privacy and cookie settings</strong> in the app. Google can use your IP address to estimate your approximate location, such as your city. Progress Evolved does not use GPS for ads. Google may process your IP address, ad interactions, diagnostics (including crash logs) and app-scoped device or account identifiers for ad delivery, aggregated reporting, analytics, and fraud prevention. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. You can remove the banner with a one-time remove-ads purchase. Optional repeatable support purchases grant no features or ad-removal benefit.</p>
-    <p>Purchases are processed directly by Google Play Billing, which handles the payment flow and store purchase record; Progress Evolved never receives card or payment account details. When the app starts, it asks Google Play which purchases you own. The app processes the Google Play product ID, purchase state, and purchase token locally only as needed to finish purchases and restore remove-ads ownership. It does not send purchase data to us or another billing provider. Support purchases do not create a restorable feature or entitlement.</p>
-
-    <h2>Other connections</h2>
-    <p>Apart from the Google services above, the app goes online only in these cases:</p>
-    <ul>
-      <li>When you open <strong>Privacy policy</strong> in Settings, the app downloads this page from GitHub Pages (progressevolvedapp.github.io), which, like any website, receives your IP address and browser details. No app data is sent. The app keeps the last copy so you can read it offline.</li>
-      <li>Each time you open or return to the app, it asks the Google Play app whether an update is available. If you accept an update, Google Play downloads it.</li>
-      <li>Links to our support page, the feedback form, and other websites open in your browser. When Health Connect shows this policy from its permission screen, it uses the copy built into the app, and a link tapped there opens inside that screen.</li>
-    </ul>
-    <p>Progress Evolved has no analytics or crash-reporting tools of its own. If you let your phone share usage and diagnostics with Google, Google Play may give us crash reports showing the device model, Android version, app version, and where the app failed, and Android System WebView, which displays the app, may send Google its own usage and crash statistics.</p>
-
-    <h2>Tester invite requests</h2>
-    <p>If you request an invite to the Android closed test, the Tally form collects the Google Play email address you provide and, if supplied, your name. Tally hosts and stores the form submission, and sends Progress Evolved an email notification. We use these details only to review your request, add approved accounts to the Google Play testing list, and contact you about access. They are not displayed publicly or combined with your app data. Contact us to correct or delete an invite request.</p>
-
-    <h2>Feedback and support</h2>
-    <p>If you choose to submit feedback through the Tally form, Tally receives the answers and optional contact email you enter, any files you choose to attach (images, videos, PDFs or text files), and the connection details any website receives, such as your IP address. After you choose <strong>Save image and open feedback form</strong>, Progress Evolved sends the app version and Android API level to Tally in editable prefilled fields. Opening the form does not attach the image or submit a report; you choose whether to attach the saved diagnostic image and submit.</p>
-    <p>The diagnostic image is a picture of the current app screen with photos and other images hidden, typed text blanked, and all other text hidden except a fixed set of the app's own labels, such as tab names. The image excludes photos, health or weight values, notes, project names, dates, account details, identifiers, and location. It is saved to your phone's gallery in Pictures/Progress Evolved Diagnostics (Android 9 and older asks where to save it) and stays there until you delete it. Its file name shows the app version, release channel, screen, Android API level, and WebView version.</p>
-    <p>Our private Google review sheet stores submitted answers, including any contact email, attachment file names, and private Tally links to the attached files. A review notification email in our inbox contains the report title and links. If a report is approved, its answers, including any contact email, attachment names and links, and Tally submission ID are copied to a private GitHub issue, which can display attached images through those links. The files are kept in Tally, though GitHub may keep its own cached copy of an image it displays. Tally submissions and review-sheet rows are deleted after 90 days. The notification email and any private GitHub issue are kept after that, and the issue keeps the copied answers, contact email, file names, and links. Please do not include personal photos, health information, backups, passwords, or recovery keys.</p>
-    <p>Our support page also offers GitHub issue forms. Anything you post there is public on GitHub, together with your GitHub username, under GitHub's own terms. If you email us, we receive your email address and message.</p>
-
-    <h2>Deletion</h2>
-    <p>Deleting an entry, photo, journal, or project moves it to Trash. Items stay there for 30 days and are deleted for good the next time you open the app after that. You can restore them before then; a project is restored from <strong>Manage projects</strong>. Emptying Trash deletes the entries, photos, and journals it shows straight away. Items it hides, such as those from a locked project, stay until they are shown again or their 30 days are up.</p>
-    <p>Under <strong>Delete device data</strong> in Settings, you can delete all photos, delete all body measurements (entered by you or from Health Connect), or delete all photos and data, which erases every entry, photo, journal, goal, phase, chart event, and import record. These actions take effect at once and also reach items in Trash, with one exception. Deleting all body measurements, which also clears the weight and body fat saved with each photo, leaves deleted entries and photos in Trash unchanged, and they keep their measurements if you restore them. A project in Trash is not left unchanged: the measurements in its entries and photos are cleared too, and stay cleared if you restore it. Deleting all body measurements also keeps the values of custom metrics you added, and your goals, phases, and chart events. Your projects and preferences, including profile height and sex, Health Connect settings and lists, locks, reminders, achievements, and automatic backup set-up, are kept. Deleting all photos, or all photos and data, resets the record of which album photos were imported, so a later album scan offers them again, and switches a watched album that imports automatically to <strong>Ask every time</strong>; deleting all photos and data also clears the goal targets saved with your preferences. Readings that came from Health Connect stay in Health Connect, so a later sync can import them again: with automatic sync on, the app imports recent readings when you open or return to it, and pulling down to refresh or importing in Settings can bring back more. To keep them from coming back, remove Progress Evolved's Health Connect permission first, or delete them in Health Connect.</p>
-    <p>If you forget a locked project's PIN, you can delete that project for good from <strong>Manage projects</strong>; it does not go to Trash. The default project cannot be deleted, so from Manage projects, or from its lock screen when no other project is locked, you can instead erase everything in it for good, which leaves it empty and unlocked. After you type DELETE, if your profile has a height or sex, the app asks whether to delete them too. If you delete them, they are cleared from your profile, and the next time you set up a project the app asks for them again and can read your height from Health Connect. If you keep them, they stay. The erase also clears the goal targets saved with your preferences. Cancel leaves the project as it is. You can also set your sex to Prefer not to say in Settings at any time, and clear your height by redoing setup.</p>
-    <p>Deleting in Progress Evolved does not remove copies outside the app: files you exported or shared, backups in your backup folder, or records written to Health Connect. Deleting a photo in Progress Evolved does not delete the original on your phone. Optional watched-album deletion is a separate, user-initiated Android action and is limited to eligible photos imported from the current watched album. Uninstalling the app, or clearing its storage in Android settings, removes everything Progress Evolved keeps in its own storage on the phone.</p>
-    <p>Because Progress Evolved has no account server, there is no copy of your app data on our side to delete. Google handles AdMob identifiers and Play purchase records; Progress Evolved does not retain a server-side copy. Purchases remain in Google Play purchase history and permanent purchases can be restored from that record. To delete feedback, an invite request, or an email you sent us, contact us.</p>
-
-    <h2>Children</h2>
-    <p>Progress Evolved is not designed for children and does not ask your age. Ads are non-personalized and limited to general-audience content for everyone.</p>
-
-    <h2>Changes to this policy</h2>
-    <p>When this policy changes, we update this page and the date at the top. The app shows the latest version when you open <strong>Privacy policy</strong> in Settings while online.</p>
-
-    <h2>Contact</h2>
-    <p>Contact: progressevolvedapp@gmail.com</p>
-  </body>
+  <section>
+    <details>
+      <summary><strong>Your rights and contact</strong> You can ask us to show, correct or delete information we hold about you.</summary>
+      <h2>We don’t keep your progress history on a server</h2>
+      <p>Progress Evolved is run by a UK sole trader. We’re the data controller for the information we use to run the app, answer questions and manage testing.</p>
+      <p>The app isn’t designed for children.</p>
+      <h2>Why we use personal information</h2>
+      <ul>
+        <li><strong>Legitimate interests.</strong> We answer support requests, manage testing, fix problems and keep the app secure.</li>
+        <li><strong>Contract.</strong> We use purchase information to deliver what you buy.</li>
+        <li><strong>Consent.</strong> We ask where required for advertising technologies. Refusing or withdrawing consent won’t stop you using the tracker.</li>
+        <li><strong>Legal obligations.</strong> We use the information needed to handle privacy requests.</li>
+      </ul>
+      <h2>Where providers handle data</h2>
+      <p>We require providers handling your information for us to give it the same protection described here.</p>
+      <p><a href="https://tally.so/help/gdpr">Tally</a> stores form data in Europe. <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy/frameworks?hl=en-uk">Google</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> may process information outside the UK, including in the US.</p>
+      <p>For transfers we arrange, we rely on UK adequacy rules or appropriate safeguards such as approved contracts. Email us for a copy of the relevant safeguards.</p>
+      <h2>You can contact us directly</h2>
+      <p>Email <a href="mailto:progressevolvedapp@gmail.com">progressevolvedapp@gmail.com</a> to request access, correction, deletion or a portable copy of your information, remove a message or tester request, or make a complaint.</p>
+      <p>You can ask us to restrict use or object to processing based on legitimate interests. Your rights depend on how we use your information.</p>
+      <p>Withdrawing consent doesn’t affect earlier lawful use.</p>
+      <p>You can also <a href="https://ico.org.uk/make-a-complaint/">complain to the UK Information Commissioner’s Office</a> or your local data protection authority.</p>
+      <p>We update the date on this page when the policy changes.</p>
+    </details>
+  </section>
+</main>
+</body>
 </html>
