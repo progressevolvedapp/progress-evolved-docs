@@ -28,11 +28,11 @@ body:
       description: Find this under Settings → About & legal. Leave blank if you are not sure.
       placeholder: "For example: 0.1.0"
   - type: input
-    id: android-version
+    id: device-os
     attributes:
-      label: Android version and device (Optional)
-      description: Leave blank if you are not sure.
-      placeholder: "For example: Android 15, Samsung Galaxy S24"
+      label: Device model and OS version (Optional)
+      description: Include your Android or iOS version if you know it.
+      placeholder: "For example, Samsung Galaxy S24 with Android 15 or iPhone 15 with iOS 18"
   - type: textarea
     id: steps
     attributes:

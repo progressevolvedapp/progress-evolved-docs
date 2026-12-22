@@ -10,7 +10,7 @@ internal release artifacts do not belong here.
 
 - Support: https://progressevolvedapp.github.io/progress-evolved-docs/support.html
 - Privacy policy: https://progressevolvedapp.github.io/progress-evolved-docs/privacypolicy.html
-- Android and iOS early access: https://progressevolvedapp.github.io/progress-evolved-docs/join.html
+- Early access through Google Play closed testing and iOS TestFlight: https://progressevolvedapp.github.io/progress-evolved-docs/join.html
 - Invited Android tester opt-in: https://play.google.com/apps/testing/app.progressevolved
 - Android and iOS invite requests: https://tally.so/r/EkoGqL
 
