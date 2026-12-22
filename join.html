@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <title>Join Progress Evolved closed testing</title>
-    <meta name="description" content="Request an invitation to Progress Evolved Android closed testing or join the test on Google Play if you are already invited. Your progress stays on your device unless you export or share it." />
+    <title>Progress Evolved early access</title>
+    <meta name="description" content="Request an invitation to test Progress Evolved on Android or iOS. Already invited on Android? Join the closed test on Google Play." />
     <style>
       :root { color-scheme: dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
       * { box-sizing: border-box; }
@@ -15,6 +15,7 @@
       .brand img { width: 64px; height: 64px; padding: 6px; object-fit: contain; flex: 0 0 auto; }
       p { color: #bbb6af; line-height: 1.55; }
       h1 { margin: 22px 0 8px; font-size: clamp(2rem, 8vw, 3rem); line-height: 1; }
+      h2 { margin: 0; font-size: 1.25rem; }
       .eyebrow { margin: 0; color: #ef8c70; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
       .actions { display: grid; gap: 12px; margin: 24px 0 16px; }
       .choice { padding: 16px; border: 1px solid #3b3d40; border-radius: 14px; background: #222428; }
@@ -23,8 +24,11 @@
       .button { min-height: 48px; display: grid; place-items: center; padding: 12px 18px; border-radius: 12px; color: #17110e; background: #ef8c70; font-weight: 800; text-decoration: none; }
       .button.secondary { color: #f6f1ea; border: 1px solid #55585d; background: #303338; }
       .note { padding: 14px; border-left: 3px solid #ef8c70; background: #222428; font-size: 0.9rem; }
+      .actions > .note { margin: 0; }
+      .choice .email { margin: 12px 0 0; overflow-wrap: anywhere; }
       nav { display: flex; gap: 18px; margin-top: 22px; }
       nav a { color: #d8d2ca; }
+      .platforms { margin-top: 0; }
     </style>
   </head>
   <body>
@@ -33,21 +37,34 @@
         <img src="./assets/progress-evolved-mark.svg" alt="Progress Evolved" />
         <p class="eyebrow">Your Progress, Made Visible.</p>
       </div>
-      <h1>Progress Evolved &mdash; Android Closed Testing</h1>
-      <p>Join the Progress Evolved Android closed test (Alpha). Request access first if your Google account has not been added yet.</p>
-      <section class="actions" aria-label="Android closed testing">
+      <h1>Progress Evolved early access</h1>
+      <p>Request an invitation to test Progress Evolved on Android or iOS.</p>
+      <nav class="platforms" aria-label="Choose your platform">
+        <a href="#android">Android</a>
+        <a href="#ios">iOS</a>
+      </nav>
+      <section class="actions" id="android" aria-labelledby="android-heading">
+        <h2 id="android-heading">Android closed testing</h2>
         <div class="choice">
           <strong>Need access?</strong>
           <p>Send the Google account email you use with Google Play. We’ll review and add approved testers manually.</p>
-          <a class="button" href="https://tally.so/r/EkoGqL">Request Invite</a>
+          <a class="button" href="https://tally.so/r/EkoGqL">Request Android invite</a>
         </div>
         <div class="choice">
           <strong>Already invited?</strong>
           <p>Use the Google account from your invitation. Choose “Become a tester” on Google Play, then follow its download link to install the app.</p>
           <a class="button secondary" href="https://play.google.com/apps/testing/app.progressevolved">Join Closed Test</a>
         </div>
+        <p class="note">If Google Play says the test is unavailable, check that you’re signed in with your invited account or request an invite above. Once your account is added, return here to join the test.</p>
       </section>
-      <p class="note">If Google Play says the test is unavailable, check that you’re signed in with your invited account or request an invite above. Once your account is added, return here to join the test.</p>
+      <section class="actions" id="ios" aria-labelledby="ios-heading">
+        <h2 id="ios-heading">iOS testing</h2>
+        <div class="choice">
+          <p>Email us to request an invitation for your iPhone. We’ll use the address you email from to contact you when testing is available and we can offer you a spot.</p>
+          <a class="button" href="mailto:progressevolvedapp@gmail.com?subject=Progress%20Evolved%20iOS%20tester%20request">Request iOS invite by email</a>
+          <p class="email">You can also send your request to progressevolvedapp@gmail.com.</p>
+        </div>
+      </section>
       <p>Your progress photos and records stay on your device unless you choose to export or share them. Invite requests are reviewed separately.</p>
       <nav aria-label="More information">
         <a href="./support.html">Help &amp; feedback</a>
